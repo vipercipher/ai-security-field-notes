@@ -393,4 +393,4 @@ for the agent-side risks.
 - MITRE ATT&CK: [T1098.001 Additional Cloud Credentials](https://attack.mitre.org/techniques/T1098/001/)
 - This log: [ANALYSIS.md, The line on autonomous containment](../ANALYSIS.md#the-line-on-autonomous-containment) · [Day 17](2026-11-19-agent-tools-mcp-permissions-tool-poisoning.md) (agent tools and permissions) · [Day 19](2026-11-21-logging-llm-apps-detect-abuse.md) (logging LLM apps) · [Day 25](2026-11-27-autonomous-containment-reversibility-blast-radius.md) (reversibility and blast radius)
 
-⬅️ [Learning log index](README.md) · ➡️ Day 27: Mini case: putting it all together (29 Nov)
+⬅️ [Learning log index](README.md) · ➡️ [Day 27: Mini case: putting it all together (29 Nov)](2026-11-29-mini-case-putting-it-all-together.md)
