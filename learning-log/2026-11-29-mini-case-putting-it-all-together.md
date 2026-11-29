@@ -406,4 +406,4 @@ run the query against a live workspace.
 - MITRE ATT&CK: [T1656 Impersonation](https://attack.mitre.org/techniques/T1656/) · [T1098.005 Device Registration](https://attack.mitre.org/techniques/T1098/005/) · [T1564.008 Email Hiding Rules](https://attack.mitre.org/techniques/T1564/008/) · [T1657 Financial Theft](https://attack.mitre.org/techniques/T1657/)
 - This log: [ANALYSIS.md](../ANALYSIS.md) · [Day 01](2026-11-03-deepfake-bec-anatomy.md) (BEC anatomy) · [Day 04](2026-11-06-payment-controls-callbacks-dual-approval.md) (payment controls) · [Day 05](2026-11-07-help-desk-social-engineering.md) (help desk) · [Day 07](2026-11-09-mfa-changes-and-inbox-rules.md) (method changes and inbox rules) · [Day 24](2026-11-26-prompt-injection-through-logs.md) (prompt injection through logs) · [Day 25](2026-11-27-autonomous-containment-reversibility-blast-radius.md) (autonomous containment)
 
-⬅️ [Learning log index](README.md) · ➡️ Day 28: Month recap and what to study next (30 Nov)
+⬅️ [Learning log index](README.md) · ➡️ [Day 28: Month recap and what to study next (30 Nov)](2026-11-30-month-recap-what-to-study-next.md)

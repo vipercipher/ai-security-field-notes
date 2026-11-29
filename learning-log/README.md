@@ -77,13 +77,13 @@ and each entry ends with exercises answered in my own words.
 | Day | Date | Topic | Entry |
 |---|---|---|---|
 | 27 | 29 Nov | Mini case: putting it all together | [Read](2026-11-29-mini-case-putting-it-all-together.md) |
-| 28 | 30 Nov | Month recap and what to study next | |
+| 28 | 30 Nov | Month recap and what to study next | [Read](2026-11-30-month-recap-what-to-study-next.md) |
 
 ---
 
 ## Progress
 
-- Entries published: **27 / 28**
+- Entries published: **28 / 28**
 - Exercises answered: tracked in each entry's **My answers** section
 
 ➡️ Back to the [main page](../README.md) · 📄 Read the [full analysis](../ANALYSIS.md).
